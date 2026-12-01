@@ -12,6 +12,8 @@ import { SafeAreaProvider } from 'react-native-safe-area-context';
 import { StatusBar } from 'expo-status-bar';
 import { DarkTheme, DefaultTheme, Stack, ThemeProvider } from 'expo-router';
 
+import { WidgetSync } from '@/components/system/WidgetSync';
+
 import { env } from '@/config/env';
 import { MODULES } from '@openmacro/core/content/registry';
 import { OPTIONAL_MODULES } from '@openmacro/core/content/optional';
@@ -103,6 +105,7 @@ export default function RootLayout() {
           <ProgressProvider>
             <ReminderSchedule />
             <StatusBar style="auto" />
+            <WidgetSync />
             <ThemeProvider value={navigationTheme}>
             <Stack
               screenOptions={{
