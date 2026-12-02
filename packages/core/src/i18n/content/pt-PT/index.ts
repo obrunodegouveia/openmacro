@@ -31,6 +31,7 @@ import { startHerePtPT } from './start-here';
 import { theBisAndTheEcbPtPT } from './the-bis-and-the-ecb';
 import { theDataYouHavePtPT } from './the-data-you-have';
 import { theForecastRoundPtPT } from './the-forecast-round';
+import { theGovernmentsMoneyPtPT } from './the-governments-money';
 import { thePlumbingPtPT } from './the-plumbing';
 import { theTreasuryOnThePhonePtPT } from './the-treasury-on-the-phone';
 import { theTreasuryYieldCurvePtPT } from './the-treasury-yield-curve';
@@ -70,6 +71,7 @@ export const ptPTContent: ContentTranslation = {
     'the-bis-and-the-ecb': theBisAndTheEcbPtPT,
     'the-data-you-have': theDataYouHavePtPT,
     'the-forecast-round': theForecastRoundPtPT,
+    'the-governments-money': theGovernmentsMoneyPtPT,
     'the-plumbing': thePlumbingPtPT,
     'the-treasury-on-the-phone': theTreasuryOnThePhonePtPT,
     'the-treasury-yield-curve': theTreasuryYieldCurvePtPT,
