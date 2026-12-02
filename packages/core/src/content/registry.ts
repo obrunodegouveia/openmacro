@@ -70,16 +70,19 @@ import { moduleWhatIsEconomics } from './lessons/module-33-what-is-economics';
  * drifting apart. A module added out of level order will render under the
  * wrong heading, so add it beside its peers.
  *
- * What Is Economics? leads. It is three short lessons on the question every
- * other module assumes an answer to — what economics is about — and it is
+ * What Is Economics? leads. It opens with a map of the five things the course
+ * explains (the economy, money, banks, the central bank, the government),
+ * then three short lessons on the question every other module assumes an
+ * answer to — what economics is about — and it is
  * where money is first introduced, as the tool that carries people's work to
- * the products and services they want. It ends by asking who creates money,
- * which is the question Banking and Money opens with.
+ * the products and services they want.
  *
- * Banking and Money comes next because it is the only module with a video on
- * every lesson. A complete beginner does better watching somebody explain a
- * balance sheet before being asked to post one, and Khan Academy's series
- * does that better than any text we would write.
+ * Then the course follows that map: money before banks. Everyday Money starts
+ * from the number in a banking app and posts the first, smallest T-account;
+ * Foundations of Fiduciary Currency explains why unbacked money is accepted
+ * and what inflation is. Banking and Money comes after them, so Khan
+ * Academy's videos build the banking system for a learner who already knows
+ * what a deposit is. It is the only module with a video on every lesson.
  *
  * The two newest modules sit in the beginner block rather than at the end,
  * which is where they were written. Neither assumes anything about banking:
@@ -89,9 +92,9 @@ import { moduleWhatIsEconomics } from './lessons/module-33-what-is-economics';
 export const MODULES: readonly Module[] = [
   // ---- beginner: assumes nothing ------------------------------------------
   moduleWhatIsEconomics,
-  moduleBankingAndMoney,
   moduleStartHere,
   moduleFoundationsFiduciaryCurrency,
+  moduleBankingAndMoney,
   moduleWhatGdpCounts,
   moduleWhatCannotStop,
 

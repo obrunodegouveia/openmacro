@@ -288,7 +288,7 @@ export const howEnergyTravelsLesson = defineLesson({
       ],
       correctOptionId: 'less',
       explanation:
-        'Money is only useful if it holds the energy you put into it. When it is created faster than what it can buy, it leaks. The next module starts with who creates most of our money, which turns out to be ordinary banks.',
+        'Money is only useful if it holds the energy you put into it. When it is created faster than what it can buy, it leaks. The next module starts with the money most people actually use: the number in a banking app, which is a promise from an ordinary bank.',
     },
   ],
   keyTakeaways: [
