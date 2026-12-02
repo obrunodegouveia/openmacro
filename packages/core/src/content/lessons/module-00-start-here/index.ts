@@ -40,8 +40,8 @@ import { readingOneHeadlineLesson } from './lesson-06-reading-one-headline';
 
 export const moduleStartHere = defineModule({
   id: 'start-here',
-  // Was "Start Here". It is the third module now that What Is Economics? and
-  // Banking and Money lead, so the name described a position it no longer had.
+  // Was "Start Here". It is the second module, after What Is Economics?, so
+  // the name described a position it no longer had.
   // The id stays `start-here`: saved progress and shared links are keyed on it.
   title: 'Everyday Money',
   description:
