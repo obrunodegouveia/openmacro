@@ -303,8 +303,8 @@ test('the kids path: the first ten Khan lessons, then it ends', () => {
   assert.equal(nextKidsLesson(module, path[0].id)?.id, path[1].id);
   assert.equal(nextKidsLesson(module, path.at(-1).id), null);
   assert.equal(lessonsForMode(module, 'standard'), module.lessons);
-  // What Is Economics? is the other module with a kids path, checked below.
-  const withKids = new Set(['banking-and-money', 'what-is-economics']);
+  // What Is Economics? and The Government's Money also have kids paths, checked below.
+  const withKids = new Set(['banking-and-money', 'what-is-economics', 'the-governments-money']);
   for (const other of MODULES.filter((candidate) => !withKids.has(candidate.id))) {
     assert.equal(moduleHasKidsPath(other), false, `${other.id} has no kids path`);
     assert.equal(lessonsForMode(other, 'kids'), other.lessons);
@@ -326,6 +326,21 @@ test('the kids path: every lesson of What Is Economics?, voiced throughout', () 
     assert.ok(lesson.challenges.length >= (lesson.hearts ?? 3), `${lesson.id}: fewer steps than hearts`);
   }
   assert.equal(nextKidsLesson(module, path.at(-1).id), null);
+});
+
+test('the kids path: every lesson of The Government’s Money, voiced throughout', () => {
+  const module = MODULES.find((candidate) => candidate.id === 'the-governments-money');
+  assert.equal(module.level, 'beginner');
+  const path = lessonsForMode(module, 'kids');
+  assert.deepEqual(
+    path.map((lesson) => lesson.id),
+    module.lessons.map((lesson) => lesson.id),
+  );
+  for (const lesson of path) {
+    const kids = lessonForMode(lesson, 'kids').challenges;
+    assert.ok(kids.every((challenge) => challenge.kids && challenge.speaker), lesson.id);
+    assert.ok(kids.length >= (lesson.hearts ?? 3), `${lesson.id}: fewer steps than hearts`);
+  }
 });
 
 test('a kids run earns no more XP than the whole lesson can', () => {

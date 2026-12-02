@@ -54,6 +54,7 @@ import { moduleHowItReachesTheEconomy } from './lessons/module-30-how-it-reaches
 import { moduleWhereTheRiskWent } from './lessons/module-31-where-the-risk-went';
 import { moduleWhatTheDebtCosts } from './lessons/module-32-what-the-debt-costs';
 import { moduleWhatIsEconomics } from './lessons/module-33-what-is-economics';
+import { moduleTheGovernmentsMoney } from './lessons/module-34-the-governments-money';
 
 /**
  * Ordered list of every module shipped with the app. Add yours here.
@@ -84,10 +85,12 @@ import { moduleWhatIsEconomics } from './lessons/module-33-what-is-economics';
  * Academy's videos build the banking system for a learner who already knows
  * what a deposit is. It is the only module with a video on every lesson.
  *
- * The two newest modules sit in the beginner block rather than at the end,
- * which is where they were written. Neither assumes anything about banking:
- * they are about a number the news quotes every quarter, and they are a
- * better second thing to read than a balance sheet is.
+ * The beginner block is the essentials and nothing else: economics, money,
+ * banking, and the government's taxes and debt. The Government's Money closes
+ * it, after the banks, because a government borrows from banks and savers.
+ * What GDP Counts and What the
+ * Economy Cannot Do Without open the intermediate block instead: they are
+ * worth reading, but a beginner does not need them first.
  */
 export const MODULES: readonly Module[] = [
   // ---- beginner: assumes nothing ------------------------------------------
@@ -95,10 +98,11 @@ export const MODULES: readonly Module[] = [
   moduleStartHere,
   moduleFoundationsFiduciaryCurrency,
   moduleBankingAndMoney,
-  moduleWhatGdpCounts,
-  moduleWhatCannotStop,
+  moduleTheGovernmentsMoney,
 
   // ---- intermediate: assumes a deposit and who issues reserves ------------
+  moduleWhatGdpCounts,
+  moduleWhatCannotStop,
   moduleCommercialCentralInterface,
   moduleTheTreasuryYieldCurve,
   moduleDebtDebasementAndCapital,

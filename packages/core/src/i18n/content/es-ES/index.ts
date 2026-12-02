@@ -31,6 +31,7 @@ import { startHereEsES } from './start-here';
 import { theBisAndTheEcbEsES } from './the-bis-and-the-ecb';
 import { theDataYouHaveEsES } from './the-data-you-have';
 import { theForecastRoundEsES } from './the-forecast-round';
+import { theGovernmentsMoneyEsES } from './the-governments-money';
 import { thePlumbingEsES } from './the-plumbing';
 import { theTreasuryOnThePhoneEsES } from './the-treasury-on-the-phone';
 import { theTreasuryYieldCurveEsES } from './the-treasury-yield-curve';
@@ -70,6 +71,7 @@ export const esESContent: ContentTranslation = {
     'the-bis-and-the-ecb': theBisAndTheEcbEsES,
     'the-data-you-have': theDataYouHaveEsES,
     'the-forecast-round': theForecastRoundEsES,
+    'the-governments-money': theGovernmentsMoneyEsES,
     'the-plumbing': thePlumbingEsES,
     'the-treasury-on-the-phone': theTreasuryOnThePhoneEsES,
     'the-treasury-yield-curve': theTreasuryYieldCurveEsES,

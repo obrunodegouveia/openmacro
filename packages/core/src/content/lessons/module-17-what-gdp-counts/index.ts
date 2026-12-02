@@ -46,7 +46,7 @@ export const moduleWhatGdpCounts = defineModule({
   description:
     'Building a hospital and bombing a city can both make GDP grow. This module shows why. GDP measures what is produced in a year, not what a country owns. It also cannot tell spending that is used up from things that last, or show who pays in the end.',
   accent: 'gold',
-  level: 'beginner',
+  level: 'intermediate',
   lessons: [
     whatGdpCountsLesson,
     consumptionIsNotCapitalLesson,

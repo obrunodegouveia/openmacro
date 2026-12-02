@@ -45,7 +45,7 @@ export const moduleWhatCannotStop = defineModule({
   description:
     'Farming is 2% of the economy, and nobody can eat without it. Computer chips are under 1%, and a shortage stopped car factories. Learn to tell how big a sector is from how much would stop without it. They are two different rankings.',
   accent: 'coral',
-  level: 'beginner',
+  level: 'intermediate',
   lessons: [
     shareIsNotImportanceLesson,
     whatStopsWhenItStopsLesson,
